@@ -79,7 +79,7 @@ layout {
 // ==========================
 // АВТОЗАПУСК И СИСТЕМА
 // ==========================
-spawn-at-startup "quickshell" "--path" "/home/alius/.config/noctalia"
+spawn-at-startup "noctalia"
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 animations {}
@@ -259,3 +259,10 @@ window-rule {
     match is-focused=false
     opacity 0.85
 }
+
+// BEGIN CURSOR_SWITCHER
+cursor {
+    xcursor-theme "Minecraft-Dungeons"
+    xcursor-size 24
+}
+// END CURSOR_SWITCHER
