@@ -6,6 +6,10 @@
 |---|---|---|
 | ![NERDTree](../../assets/nvim-nerdtree.jpg) | ![Code](../../assets/nvim-code.jpg) | ![Cheatsheet](../../assets/nvim-cheatsheet.jpg) |
 
+| Встроенный Yazi | Плавающий терминал (`fastfetch`) |
+|---|---|
+| ![Yazi](../../assets/nvim-yazi.jpg) | ![Terminal](../../assets/nvim-terminal.jpg) |
+
 ## Основные фишки
 
 - **Полная работа на русской раскладке:**
